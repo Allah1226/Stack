@@ -6,6 +6,7 @@ using namespace std;
 
 int main()
 {
+    cout << "Git hello \n";
     Stack st(4);
     int arr[]={10, 32, -6, 22, -34, 9};
     for(int i=0; i<6; i++)
