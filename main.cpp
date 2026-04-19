@@ -6,7 +6,7 @@ using namespace std;
 
 int main()
 {
-    int num = 1;
+    int num = 1.2;
 	cout << "branch - " << num << endl;
     cout << "Git hello \n";
     Stack st(4);
